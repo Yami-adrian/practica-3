@@ -8,14 +8,12 @@ package auxi;
  *
  * @author ADRIAN
  */
-public class eje5 {
+public class pol5 {
     public static void main(String[] args) {
-        Servidor s = new Servidor();
-        s.agregarJugador("Adrian",120);
-        s.agregarJugador("Gabo",65);
-        s.agregarJugador("Angel",200);
-        s.stacksDiamantes();
-        s.jugadorMasDiamantes();
-        s.totalDiamantes();
+        String[] nombres = {"Luis", "Aracely"};
+        int[] notas = {67, 89};
+        Aula aula = new Aula("A1", 2, nombres, notas);
+        aula.mostrarDatos();
+        aula.mostrarDatos(1);
     }
 }
